@@ -3,7 +3,11 @@ Welcome to Claire Eichenberg's Data-Science-Class-2023 wiki!
 Portfolio Project Checklist
 1. 2x MX Excel dashboards - hosted as webpages
 
+This first data set involves housing prices in California
+
 https://drive.google.com/file/d/1BUMBc4liqdBp4HsYXfko2QtuVSDVuu_i/view?usp=share_link
+
+This second data set involves the price of Microsoft stock over time
 
 https://drive.google.com/file/d/1i7KZguKGBBoP3gheGBI9cu32fogf7Fdk/view?usp=share_link
 
