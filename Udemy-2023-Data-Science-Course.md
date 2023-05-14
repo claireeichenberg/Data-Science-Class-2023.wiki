@@ -11,8 +11,6 @@ This second data set involves the price of Microsoft stock over time
 
 https://drive.google.com/file/d/1i7KZguKGBBoP3gheGBI9cu32fogf7Fdk/view?usp=share_link
 
-https://drive.google.com/file/d/1E8gWxgUK0ABxFAq_d-LJPyyNVrDVeKIs/view?usp=share_link
-
 2.  1x Tableau Public Dashboard
 
 See story that includes 2 dashboards below
